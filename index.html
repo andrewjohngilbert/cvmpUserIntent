@@ -1,218 +1,234 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-81D6829LG0"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-81D6829LG0');
-</script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-81D6829LG0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-81D6829LG0');
+  </script>
 
   <meta charset="utf-8">
-  <!-- Meta tags for social media banners, these should be filled in appropriatly as they are your "business card" -->
-  <!-- Replace the content tag with appropriate information -->
-  <meta name="description" content="This research introduces a novel approach integrating 3D features and depth maps alongside RGB features to enhance action recognition accuracy. Our method involves processing estimated depth maps through a separate branch from the RGB feature encoder and fusing the features to understand the scene and actions comprehensively. Using the Side4Video framework and VideoMamba, which employ CLIP and VisionMamba for spatial feature extraction, our approach outperformed our implementation of the Side4Video network on the Something-Something V2 dataset.">
-  <meta property="og:title" content="DEAR: Depth-Estimated Action Recognition"/>
-  <meta property="og:description" content="This research introduces a novel approach integrating 3D features and depth maps alongside RGB features to enhance action recognition accuracy. Our method involves processing estimated depth maps through a separate branch from the RGB feature encoder and fusing the features to understand the scene and actions comprehensively. Using the Side4Video framework and VideoMamba, which employ CLIP and VisionMamba for spatial feature extraction, our approach outperformed our implementation of the Side4Video network on the Something-Something V2 dataset."/>
-  <meta property="og:url" content="https://andrewjohngilbert.github.io/dear/"/>
-  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X630-->
-  <meta property="og:image" content="assets/dear_Teaser.png" />
-  <meta property="og:image:width" content="1200"/>
-  <meta property="og:image:height" content="630"/>
-
-
-  <meta name="twitter:title" content="DEAR: Depth-Estimated Action Recognition">
-  <meta name="twitter:description" content="This research introduces a novel approach integrating 3D features and depth maps alongside RGB features to enhance action recognition accuracy. Our method involves processing estimated depth maps through a separate branch from the RGB feature encoder and fusing the features to understand the scene and actions comprehensively. Using the Side4Video framework and VideoMamba, which employ CLIP and VisionMamba for spatial feature extraction, our approach outperformed our implementation of the Side4Video network on the Something-Something V2 dataset">
-  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X600-->
-  <meta name="twitter:image" content="asserts/dear_Teaser.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <!-- Keywords for your paper to be indexed by-->
-  <meta name="keywords" content="Machine Learning, Depth, Video Understanding,andrew Gilbert, Sadegh Rahmani,">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Predicting Game Engine Interface Changes from User Intent</title>
+  <meta name="description" content="A vision-language model that predicts where a game engine’s interface will change next, from a screenshot and a description of what the user is trying to do. CVMP 2026 short paper.">
+  <meta name="keywords" content="game engines, graphical user interfaces, user intent, vision-language models, Godot, GUI agents, human-computer interaction, CVMP 2026">
+  <meta name="author" content="Oberon Buckingham-West, Polly Dalton, Simon Hadfield, Andrew Gilbert">
+  <link rel="canonical" href="https://andrewjohngilbert.github.io/cvmpUserIntent/">
 
+  <!-- Sharing previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://andrewjohngilbert.github.io/cvmpUserIntent/">
+  <meta property="og:title" content="Predicting Game Engine Interface Changes from User Intent">
+  <meta property="og:description" content="A vision-language model that predicts where a game engine’s interface will change next, from a screenshot and a description of what the user is trying to do. CVMP 2026 short paper.">
+  <meta property="og:image" content="https://andrewjohngilbert.github.io/cvmpUserIntent/assets/UserIntent_Teaser.jpg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="581">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Predicting Game Engine Interface Changes from User Intent">
+  <meta name="twitter:description" content="A vision-language model that predicts where a game engine’s interface will change next, from a screenshot and a description of what the user is trying to do. CVMP 2026 short paper.">
+  <meta name="twitter:image" content="https://andrewjohngilbert.github.io/cvmpUserIntent/assets/UserIntent_Teaser.jpg">
 
-  <title>DEAR: Depth-Estimated Action Recognition</title>
-  <link rel="icon" type="image/x-icon" href="static/images/favicon-32x32.png">
-  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
-  rel="stylesheet">
+  <!-- Google Scholar -->
+  <meta name="citation_title" content="Predicting Game Engine Interface Changes from User Intent">
+  <meta name="citation_author" content="Oberon Buckingham-West">
+  <meta name="citation_author" content="Polly Dalton">
+  <meta name="citation_author" content="Simon Hadfield">
+  <meta name="citation_author" content="Andrew Gilbert">
+  <meta name="citation_publication_date" content="2026">
+  <meta name="citation_conference_title" content="ACM SIGGRAPH European Conference on Visual Media Production (CVMP)">
+  <meta name="citation_pdf_url" content="https://andrewjohngilbert.github.io/cvmpUserIntent/assets/UserIntent_CVMP2026_Paper.pdf">
 
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Predicting Game Engine Interface Changes from User Intent",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Oberon Buckingham-West"
+      },
+      {
+        "@type": "Person",
+        "name": "Polly Dalton"
+      },
+      {
+        "@type": "Person",
+        "name": "Simon Hadfield"
+      },
+      {
+        "@type": "Person",
+        "name": "Andrew Gilbert"
+      }
+    ],
+    "datePublished": "2026",
+    "url": "https://andrewjohngilbert.github.io/cvmpUserIntent/",
+    "description": "A vision-language model that predicts where a game engine’s interface will change next, from a screenshot and a description of what the user is trying to do. CVMP 2026 short paper.",
+    "image": "https://andrewjohngilbert.github.io/cvmpUserIntent/assets/UserIntent_Teaser.jpg",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "ACM SIGGRAPH European Conference on Visual Media Production (CVMP)"
+    }
+  }
+  </script>
+
+  <link rel="icon" type="image/png" href="static/images/favicon-32x32.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
   <link rel="stylesheet" href="static/css/bulma.min.css">
-  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
-  <link rel="stylesheet" href="static/css/bulma-slider.min.css">
-  <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
-  <link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="static/css/index.css">
-
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <link rel="stylesheet" href="static/css/project.css">
   <script defer src="static/js/fontawesome.all.min.js"></script>
-  <script src="static/js/bulma-carousel.min.js"></script>
-  <script src="static/js/bulma-slider.min.js"></script>
-  <script src="static/js/index.js"></script>
+  <script defer src="static/js/project.js"></script>
 </head>
-<body>
+<body class="project-page">
 
-
-  <section class="hero">
-    <div class="hero-body">
-      <div class="container is-max-desktop">
-        <div class="columns is-centered">
-          <div class="column has-text-centered">
-            <h1 class="title is-1 publication-title">DEAR: Depth-Estimated Action Recognition</h1>
-            <div class="is-size-5 publication-authors">
-              <!-- Paper authors -->
-              <span class="author-block">
-                <a href="https://www.linkedin.com/in/sadegh-rahmani" target="_blank">Sadegh Rahmani</a>[1]<sup></sup>,</span>
-                <span class="author-block">
-                  <a href="F" target="_blank">Filip Rybansky</a>[2]<sup></sup>,</span>
-                  <span class="author-block">
-                    <a href="https://www.ncl.ac.uk/medical-sciences/people/profile/quocvuong.html" target="_blank">Quoc Vuong</a>[2]<sup></sup>,</span>
-                <span class="author-block">
-                  <a href="https://www.surrey.ac.uk/people/frank-guerin" target="_blank">Frank Guerin</a>[1]<sup></sup>,</span>
-                  <span class="author-block">
-                    <a href="https://andrewjohngilbert.github.io/" target="_blank">Andrew Gilbert</a>[1]<sup></sup>,</span>
-                  </div>
-
-                  <div class="is-size-5 publication-authors">
-                    <span class="author-block">[1] Unviersity of Surrey [2] Unviersityof Newcastle<br> <a href="https://eccv2024.ecva.net/" target="_blank">The European Conference of Computer Vision 2024</a> <a href="https://sites.google.com/view/hcvworkshop2024" target="_blank">Human-inspired Computer Vision Workshop</a>              
-                  </div>
-
-                  <div class="column has-text-centered">
-                    <div class="publication-links">
-                         <!-- Arxiv PDF link -->
-                      <span class="link-block">
-                        <a href="https://andrewjohngilbert.github.io/dear/assets/dear_paper.pdf" target="_blank"
-                        class="external-link button is-normal is-rounded is-dark">
-                        <span class="icon">
-                          <i class="fas fa-file-pdf"></i>
-                        </span>
-                        <span>Paper</span>
-                      </a>
-                    </span>
-
-                    <!-- Supplementary PDF link -->
-                   <span class="link-block">
-                      <a href="assets/DEAR HCV Poster.pdf" target="_blank"
-                      class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon">
-                        <i class="fas fa-file-pdf"></i>
-                      </span>
-                      <span>Poster</span>
-                    </a>
-                  </span>
- 
-                  <!-- Github link -->
-                <span class="link-block">
-                    <a href="https://github.com/SadeghRahmaniB/DEAR" target="_blank"
-                    class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fab fa-github"></i>
-                    </span>
-                    <span>Code</span>
-                  </a>
-                </span>
-              
-
-                
-            </div>
-          </div>
-        </div>
-      </div>
+  <div class="site-bar">
+    <div class="site-bar-inner">
+      <a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>
+      <nav aria-label="Main site">
+        <a href="https://andrewjohngilbert.github.io/research/">Research</a>
+        <a href="https://andrewjohngilbert.github.io/publications/">Publications</a>
+        <a href="https://andrewjohngilbert.github.io/phd/">PhD opportunities</a>
+      </nav>
     </div>
   </div>
-</section>
 
-
-<!-- Teaser video-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
-    <div class="hero-body">
-      <img src="assets/dear_teaser.jpg">
-      <h2 class="subtitle has-text-centered">
-        We perform supervised action recognition using a fusion of RGB and depth map frames. We used S4V network for processing RGB and the same network plus VideoMamba to extract depth features. Gated cross-attention (GCA) has been used for fusing modalities, while mean operation has been selected for fusing models' scores.
-      </h2>
-    </div>
-  </div>
-</section>
-<!-- End teaser video -->
-
-<!-- Paper abstract -->
-<section class="section hero is-light">
-  <div class="container is-max-desktop">
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-four-fifths">
-        <h2 class="title is-3">Abstract</h2>
-        <div class="content has-text-justified">
-          <p>
-            Detecting actions in videos, particularly within cluttered scenes, poses significant challenges due to the limitations of 2D frame analysis from a camera perspective. Unlike human vision, which benefits from 3D understanding, recognizing actions in such environments can be difficult. This research introduces a novel approach integrating 3D features and depth maps alongside RGB features to enhance action recognition accuracy. Our method involves processing estimated depth maps through a separate branch from the RGB feature encoder and fusing the features to understand the scene and actions comprehensively. Using the Side4Video framework and VideoMamba, which employ CLIP and VisionMamba for spatial feature extraction, our approach outperformed our implementation of the Side4Video network on the Something-Something V2 dataset.
-          </p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- End paper abstract -->
-
-
-
-<!-- Paper poster -->
-
-  <section class="hero is-small is-light">
-  <div class="hero-body">
+  <main>
+  <header class="project-header">
     <div class="container">
-      <h2 class="title">Poster</h2>
+      <h1 class="publication-title">Predicting Game Engine Interface Changes from User Intent</h1>
+      <div class="publication-authors">
+        <span class="author-block"><a href="https://www.linkedin.com/in/oberon-dsbw/" target="_blank" rel="noopener">Oberon Buckingham-West</a><sup>1</sup>,</span>
+        <span class="author-block"><a href="https://pure.royalholloway.ac.uk/en/persons/polly-dalton/" target="_blank" rel="noopener">Polly Dalton</a><sup>3</sup>,</span>
+        <span class="author-block"><a href="https://personalpages.surrey.ac.uk/s.hadfield/biography.html" target="_blank" rel="noopener">Simon Hadfield</a><sup>2</sup>,</span>
+        <span class="author-block"><a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a><sup>1</sup></span>
+      </div>
+      <div class="affiliations">
+        <span><sup>1</sup> Surrey Institute for People-Centred Artificial Intelligence, University of Surrey</span>
+        <span><sup>2</sup> Centre for Vision, Speech and Signal Processing (CVSSP), University of Surrey</span>
+        <span><sup>3</sup> Department of Psychology, Royal Holloway University of London</span>
+      </div>
+      <p class="venue"><a href="https://www.cvmp-conference.org/2026/" target="_blank" rel="noopener">European Conference on Visual Media Production (CVMP) 2026</a>, Short Paper</p>
+      <div class="publication-links">
+        <a class="button" href="assets/UserIntent_CVMP2026_Paper.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Paper</span></a>
+        <a class="button" href="assets/UserIntent_CVMP2026_Poster.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-image" aria-hidden="true"></i></span><span>Poster</span></a>
+      </div>
+    </div>
+  </header>
 
-      <iframe  src="assets/DEAR HCV Poster.pdf" width="100%" height="1000">
-          </iframe>
-        
+  <section class="section is-tight">
+    <div class="container question-banner">
+      <h2 class="title is-2">Can AI guide you through complex software, rather than do it for you?</h2>
+      <p class="subtitle">Given a screenshot and a description of what the user wants to do, our model predicts where the interface will change next.</p>
+    </div>
+  </section>
+
+  <section class="section is-tight">
+    <div class="container">
+      <img src="assets/UserIntent_Teaser.jpg" alt="A user learning from a tutorial video and its transcript. Instead of showing where to click, the method predicts the next visual state of the interface." width="1920" height="581">
+      <p class="figure-caption">People learn creative software from noisy videos, static documents and language models. Rather than telling the user where to click, we predict what will change on screen.</p>
+    </div>
+  </section>
+
+  <section class="section is-band" id="overview">
+    <div class="container">
+      <h2 class="title is-3">Overview</h2>
+      <div class="content">
+        <p>From generating world simulations to modern entertainment, game engines such as Unreal, Unity and Godot provide democratised access to powerful, creative software. As these platforms increase in sophistication, so does the complexity of their graphical user interfaces (GUIs), which can create a considerable barrier to entry and impose a high cognitive load on new users.</p>
+        <p>Specialised GUI agents and open-weight vision-language models focus on answering user queries or automating aspects of interaction. However, bypassing user interaction could risk developing understanding and competency with the software. Therefore, we propose a method that predicts a user’s intent using a screenshot and a text description of their activity to identify the likely next area of change or interest on screen. By guiding users rather than solving their challenges, we take a step toward future models that could encourage skill development and reduce cognitive load for users.</p>
       </div>
     </div>
   </section>
-<!--End paper poster -->
 
-
-<!--BibTex citation -->
-  <section class="section" id="BibTeX">
-    <div class="container is-max-desktop content">
-      <h2 class="title">BibTeX</h2>
-      <pre><code>@inproceedings{Rahmani:Dear:ECCVWS:2024,
-        AUTHOR = Rahmani, Sadegh and Rybansky, Filip and Vuong, Quoc and Guerin, Frank and Gilbert, Andrew ",
-        TITLE = "DEAR: Depth-Estimated Action Recognition",
-        BOOKTITLE = " The European Conference of Computer Vision 2024, Human-inspired Computer Vision Workshop",
-        YEAR = "2024",
-        }</code></pre>
-    </div>
-</section>
-<!--End BibTex citation -->
-
-
-  <footer class="footer">
-  <div class="container">
-    <div class="columns is-centered">
-      <div class="column is-8">
-        <div class="content">
-
-          <p>
-            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
-            You are free to borrow the of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
-            Commons Attribution-ShareAlike 4.0 International License</a>.
-          </p>
-
-        </div>
+  <section class="section" id="method">
+    <div class="container">
+      <h2 class="title is-3">Method</h2>
+      <img src="assets/UserIntent_Model.jpg" alt="System architecture: tutorial videos are turned into screenshots, action annotations and target locations, which train LoRA adapters and a cell classifier on a frozen Qwen3-VL-8B model." width="1920" height="1012" loading="lazy">
+      <p class="figure-caption is-long">System architecture. Base weights are frozen and quantised; the LoRA adapters and cell classifier are trained jointly. The centre of each interface change is mapped onto a 16 × 9 grid of 144 cells, which gives the target to predict.</p>
+      <div class="content" style="margin-top:2rem;">
+        <p>Labelled datasets for complex creative software are scarce, so we create our own using the Godot Engine and user-generated video tutorials. Interface changes are found by comparing video frames, and each pair of frames is annotated with the action that caused the change. We then adapt the Qwen3-VL-8B vision-language model with LoRA and a classifier head. Models are kept below 10 billion parameters so that inference stays feasible on consumer-grade hardware.</p>
       </div>
     </div>
-  </div>
-</footer>
+  </section>
 
-<!-- Statcounter tracking code -->
-  
-<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
+  <section class="section is-band" id="results">
+    <div class="container">
+      <h2 class="title is-3">Results</h2>
+      <div class="columns has-text-centered">
+        <div class="column is-one-third"><div class="feature-card"><div class="result-number">0.194</div><div class="result-label">Top-1 accuracy across 144 cells, against 0.122 for the baseline</div></div></div>
+        <div class="column is-one-third"><div class="feature-card"><div class="result-number">0.110</div><div class="result-label">Best score from an existing model without fine-tuning</div></div></div>
+        <div class="column is-one-third"><div class="feature-card"><div class="result-number">127</div><div class="result-label">real-world tutorial videos, giving 5,764 training samples</div></div></div>
+      </div>
+      <div class="content" style="margin-top:2rem;">
+        <p>Neither general vision-language models nor specialised GUI agents transfer to anticipating intent in this setting. Two controls test whether our result reflects genuine learning: shuffling the annotations drops accuracy to 0.096, and withholding the images gives only 0.136. The model depends on the annotation, and text alone is not enough.</p>
+        <table class="table is-fullwidth is-striped">
+          <thead><tr><th>Model</th><th>Fine-tuned</th><th>Top-1 accuracy</th></tr></thead>
+          <tbody>
+            <tr><td>Static-cell baseline</td><td>No</td><td>0.122 ± 0.014</td></tr>
+            <tr><td>ShowUI-2B</td><td>No</td><td>0.029 ± 0.007</td></tr>
+            <tr><td>UI-TARS-7B</td><td>No</td><td>0.032 ± 0.008</td></tr>
+            <tr><td>InternVL3.5-8B</td><td>No</td><td>0.072 ± 0.011</td></tr>
+            <tr><td>OS-Atlas-Base-7B</td><td>No</td><td>0.080 ± 0.012</td></tr>
+            <tr><td>Qwen3-VL-8B</td><td>No</td><td>0.101 ± 0.013</td></tr>
+            <tr><td>DeepSeek-VL2-small</td><td>No</td><td>0.110 ± 0.014</td></tr>
+            <tr><td>Ours, shuffled labels</td><td>Yes</td><td>0.096 ± 0.013</td></tr>
+            <tr><td>Ours, text only</td><td>Yes</td><td>0.136 ± 0.015</td></tr>
+            <tr><th scope="row">Ours</th><td>Yes</td><td><strong>0.194 ± 0.017</strong></td></tr>
+          </tbody>
+        </table>
+        <p class="is-size-7">Top-1 centre-cell accuracy on our Godot GUI benchmark, ± binomial standard error. The baseline always picks the most frequent cell in the training data.</p>
+      </div>
+    </div>
+  </section>
 
-    <!-- End of Statcounter Code -->
+  <section class="section" id="examples">
+    <div class="container">
+      <h2 class="title is-3">Examples</h2>
+      <img src="assets/UserIntent_Grid.jpg" alt="Godot editor with a 16 by 9 grid overlay showing the true area of change and the predictions of seven models for a Create Folder action." width="1920" height="1087" loading="lazy">
+      <p class="figure-caption is-long">Predictions for the action “The user is going to click the ‘Create Folder’ button in the file dialog toolbar. Where is the UI change going to occur?” Yellow marks the true change and teal marks our prediction.</p>
+      <img src="assets/UserIntent_Examples.jpg" alt="Two positive examples in the Godot editor: the viewport changing when a playtest starts, and a new window appearing when background properties are changed." width="1920" height="623" loading="lazy">
+      <p class="figure-caption">Positive examples: the viewport changes when the user starts a playtest (left), and a new window appears when they change background properties (right).</p>
+    </div>
+  </section>
 
-  </body>
-  </html>
+  <section class="section is-band">
+    <div class="container">
+      <h2 class="title is-3">Poster</h2>
+      <iframe class="document-embed" src="assets/UserIntent_CVMP2026_Poster.pdf" title="Poster: Predicting Game Engine Interface Changes from User Intent" loading="lazy"></iframe>
+      <div class="publication-links">
+        <a class="button" href="assets/UserIntent_CVMP2026_Poster.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Open the poster</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="BibTeX">
+    <div class="container">
+      <h2 class="title is-3">BibTeX</h2>
+      <div class="bibtex-wrap">
+        <div class="bibtex-tools"><button class="button is-small copy-button" type="button" data-copy-bibtex>Copy BibTeX</button></div>
+        <pre><code id="bibtex">@inproceedings{BuckinghamWest:UserIntent:CVMP:2026,
+  author    = {Buckingham-West, Oberon and Dalton, Polly and Hadfield, Simon and Gilbert, Andrew},
+  title     = {Predicting Game Engine Interface Changes from User Intent},
+  booktitle = {ACM SIGGRAPH European Conference on Visual Media Production (CVMP), Short Papers},
+  year      = {2026}
+}</code></pre>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="footer">
+    <p>Part of the research of <a href="https://andrewjohngilbert.github.io/">Dr Andrew Gilbert</a>, University of Surrey. See <a href="https://andrewjohngilbert.github.io/publications/">all publications</a>.</p>
+    <p class="share">Share this page:
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fandrewjohngilbert.github.io%2FcvmpUserIntent%2F" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fandrewjohngilbert.github.io%2FcvmpUserIntent%2F&amp;text=Predicting%20Game%20Engine%20Interface%20Changes%20from%20User%20Intent" target="_blank" rel="noopener">X</a> ·
+      <button type="button" data-copy-link>Copy link</button>
+    </p>
+    <p>Built with the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a>, adopted from <a href="https://nerfies.github.io" target="_blank" rel="noopener">Nerfies</a>. Licensed under <a rel="license noopener" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.</p>
+  </footer>
+
+</body>
+</html>
